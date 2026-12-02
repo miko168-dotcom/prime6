@@ -1,0 +1,117 @@
+:root{--black:#050505;--black-light:#101010;--black-card:#151515;--yellow:#f5b800;--yellow-light:#ffc928;--white:#fff;--gray:#a3a3a3;--gray-light:#d4d4d4;--border:#292929}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--black);color:var(--white);line-height:1.6}
+a{transition:.3s}.container{width:90%;max-width:1200px;margin:auto}
+.header{position:sticky;top:0;z-index:1000;background:rgba(0,0,0,.96);border-bottom:1px solid var(--border);backdrop-filter:blur(10px)}
+.navbar{width:90%;max-width:1300px;min-height:75px;margin:auto;display:flex;align-items:center;justify-content:space-between}
+.brand img{width:95px;height:60px;object-fit:contain;display:block}
+.nav-menu{display:flex;align-items:center;gap:20px;list-style:none}
+.nav-menu a{color:#fff;text-decoration:none;font-size:13px;font-weight:bold;text-transform:uppercase}
+.nav-menu a:hover{color:var(--yellow)}
+.menu-button{display:none;background:transparent;border:0;color:#fff;font-size:27px;cursor:pointer}
+.hero {
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+.hero-content{width:90%;max-width:1200px;margin:auto;position:relative;z-index:2}
+.hero-small,.section-label{color:var(--yellow);font-size:13px;font-weight:bold;letter-spacing:3px;margin-bottom:15px}
+.hero h1{font-size:clamp(55px,8vw,100px);line-height:.95;font-weight:900;letter-spacing:-3px;margin-bottom:30px}
+.hero h1 span,.section-heading h2 span,.intro-title h2 span,.health-content h2 span,.page-hero h1 span,.content-section h2 span{color:var(--yellow)}
+.hero-description{max-width:550px;color:var(--gray-light);font-size:18px;margin-bottom:35px}
+.button{display:inline-block;padding:14px 28px;text-decoration:none;font-size:13px;font-weight:bold;letter-spacing:1px;border:2px solid transparent;cursor:pointer}
+.button-primary{background:var(--yellow);color:#000}.button-primary:hover{background:var(--yellow-light);transform:translateY(-3px)}
+.button-outline{border-color:#fff;color:#fff;margin-left:10px}.button-outline:hover{background:#fff;color:#000}
+.introduction,.health-section{background:var(--black-light);padding:110px 0}
+.intro-grid,.two-column{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.intro-title h2,.content-section h2{font-size:clamp(35px,5vw,60px);line-height:1.1}
+.intro-text,.content-section p{color:var(--gray);font-size:16px}.intro-text p{margin-bottom:20px}
+.text-link{display:inline-block;color:var(--yellow);text-decoration:none;font-size:13px;font-weight:bold;letter-spacing:1px}.text-link:hover{transform:translateX(5px)}
+.program-section,.schedule-section,.content-section{background:var(--black);padding:110px 0}
+.section-heading{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:50px}.section-heading h2{font-size:clamp(35px,5vw,55px);line-height:1.1}.section-heading.center{display:block;text-align:center}
+.program-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.program-card,.info-card,.activity-card,.trainer-card,.program-detail,.why-card,.price-card{position:relative;background:var(--black-card);border:1px solid var(--border);padding:30px 25px;transition:.3s}
+.program-card{min-height:310px}.program-card:hover,.info-card:hover,.activity-card:hover,.program-detail:hover,.price-card:hover{border-color:var(--yellow);transform:translateY(-6px)}
+.program-number{position:absolute;top:20px;right:20px;color:#555;font-size:13px;font-weight:bold}.program-icon,.activity-icon{font-size:40px;margin-bottom:20px}
+.program-card h3,.info-card h3,.activity-card h2,.trainer-card h3{font-size:21px;margin-bottom:12px}
+.program-card p,.info-card p,.activity-card p,.trainer-card p,.program-detail p,.why-card p,.price-card p{color:var(--gray);font-size:14px;margin-bottom:20px}
+.program-card a,.program-detail a{color:var(--yellow);text-decoration:none;font-size:12px;font-weight:bold;letter-spacing:1px}
+.why-section,.dark-section{background:#0c0c0c;padding:110px 0}.why-grid,.info-grid,.card-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.info-grid{grid-template-columns:repeat(3,1fr)}.card-grid{grid-template-columns:repeat(3,1fr)}
+.why-card{text-align:center}.why-icon{font-size:40px;margin-bottom:15px}.why-card h3{font-size:18px;margin-bottom:10px}
+.schedule-table-wrapper{overflow-x:auto}.schedule-table{width:100%;border-collapse:collapse;min-width:650px}.schedule-table th{background:var(--yellow);color:#000;padding:16px;text-align:left;font-size:13px;text-transform:uppercase}.schedule-table td{padding:18px 16px;border-bottom:1px solid var(--border);color:var(--gray-light);font-size:14px}.schedule-table tr:hover td{background:#111}.schedule-table td:nth-child(3){color:var(--yellow);font-weight:bold}
+.health-grid,.bmi-layout{display:grid;grid-template-columns:1.4fr .8fr;gap:50px;align-items:center}.health-content h2{font-size:clamp(40px,5vw,65px);line-height:1.05;margin-bottom:25px}.health-content>p{max-width:600px;color:var(--gray);margin-bottom:30px}.bmi-box,.bmi-form{background:var(--black);border:1px solid var(--border);padding:40px}.bmi-label{color:var(--yellow);font-size:12px;font-weight:bold;letter-spacing:2px}.bmi-box h3{font-size:30px;margin:10px 0}.bmi-box>p{color:var(--gray);font-size:14px;margin-bottom:25px}.bmi-button{color:var(--yellow);text-decoration:none;font-size:12px;font-weight:bold}
+.membership-cta{padding:130px 20px;text-align:center;background:var(--yellow);color:#000}.membership-cta .section-label{color:#000}.membership-cta h2{font-size:clamp(50px,8vw,95px);line-height:.95;margin-bottom:25px}.membership-cta h2 span{color:#fff}.membership-cta p{margin-bottom:30px}.membership-cta .button-primary{background:#000;color:#fff}
+footer{background:#000}.footer-grid{padding:70px 0;display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:40px}.footer-brand img{width:110px;height:70px;object-fit:contain;margin-bottom:15px}.footer-brand p,.footer-contact p,.footer-menu a{color:var(--gray);font-size:14px}.footer-brand p{max-width:300px}.footer-grid h3{font-size:15px;margin-bottom:20px}.footer-menu a{display:block;text-decoration:none;margin-bottom:10px}.footer-menu a:hover{color:var(--yellow)}.footer-contact p{margin-bottom:10px}.footer-bottom{border-top:1px solid var(--border);text-align:center;padding:20px}.footer-bottom p{color:#666;font-size:12px}
+.page-hero{padding:120px 0 90px;background:linear-gradient(135deg,#090909,#151515);border-bottom:1px solid var(--border)}.page-hero h1{font-size:clamp(48px,7vw,85px);line-height:1;margin-bottom:20px}.page-hero>div>p:last-child{max-width:650px;color:var(--gray)}
+.dark-section .section-heading h2,.content-section h2{margin-bottom:20px}
+.trainer-card{text-align:center}.avatar{width:90px;height:90px;border-radius:50%;background:var(--yellow);color:#000;display:grid;place-items:center;margin:0 auto 20px;font-size:40px;font-weight:bold}
+.program-detail{min-height:270px}.program-detail>span{color:var(--yellow);font-weight:bold}.activity-card{min-height:220px}
+.notice{margin-top:25px;padding:18px;background:#111;border-left:3px solid var(--yellow);color:var(--gray)}
+.bmi-form{display:flex;flex-direction:column;gap:10px}.bmi-form label,.registration-form label{font-size:13px;font-weight:bold}.bmi-form input,.registration-form input,.registration-form select,.registration-form textarea{width:100%;padding:13px;background:#0b0b0b;border:1px solid var(--border);color:#fff;outline:none;font-family:inherit}.bmi-form input:focus,.registration-form input:focus,.registration-form select:focus,.registration-form textarea:focus{border-color:var(--yellow)}.result-box{padding:15px;margin-top:10px;background:#111;border:1px solid var(--border);color:var(--gray-light)}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.price-card{min-height:420px}.price-card.featured{border-color:var(--yellow)}.price-card h2{font-size:40px;color:#fff}.price-card ul{list-style:none;color:var(--gray);margin:25px 0}.price-card li{padding:8px 0;border-bottom:1px solid var(--border)}.price-card .button{margin-top:10px}
+.form-container{max-width:850px}.registration-form{display:flex;flex-direction:column;gap:12px;background:var(--black-card);border:1px solid var(--border);padding:40px}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:20px}.form-row>div{display:flex;flex-direction:column;gap:8px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.contact-info h2{font-size:clamp(40px,5vw,60px);line-height:1.05;margin-bottom:40px}.contact-item{border-bottom:1px solid var(--border);padding:20px 0}.contact-item strong{display:block;color:var(--yellow);margin-bottom:5px}.contact-item p{margin:0}.map-placeholder{min-height:430px;background:#111;border:1px solid var(--border);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.map-placeholder>div{font-size:60px;margin-bottom:10px}.map-placeholder h3{font-size:25px;margin-bottom:5px}.map-placeholder p{margin-bottom:25px}
+@media(max-width:1050px){.nav-menu{gap:13px}.nav-menu a{font-size:11px}.program-grid{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:800px){.menu-button{display:block}.nav-menu{display:none;position:absolute;top:75px;left:0;width:100%;padding:25px;background:#050505;border-bottom:1px solid var(--border);flex-direction:column;align-items:center;gap:20px}.nav-menu.active{display:flex}.hero{min-height:650px;background-position:60% center}.button-outline{margin-left:0}.intro-grid,.two-column,.health-grid,.bmi-layout,.contact-grid{grid-template-columns:1fr;gap:40px}.section-heading{align-items:flex-start;flex-direction:column;gap:20px}.program-grid,.why-grid,.info-grid,.card-grid,.pricing-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}.page-hero{padding:90px 0 70px}}
+@media(max-width:500px){.container{width:88%}.hero{min-height:600px}.hero h1{font-size:52px}.hero-small{font-size:11px;letter-spacing:2px}.hero-buttons{flex-direction:column;align-items:flex-start}.button{width:100%;text-align:center}.bmi-box,.bmi-form,.registration-form{padding:30px 25px}.membership-cta{padding:100px 20px}}
+
+.bmi-result-content {
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+.recommended-program {
+    background: #f1f5f9;
+    padding: 18px;
+    border-radius: 10px;
+    margin: 15px 0;
+    border-left: 4px solid #075e54;
+}
+
+.recommended-program h3 {
+    color: #075e54;
+    margin-bottom: 8px;
+}
+
+.recommended-program p {
+    margin-bottom: 15px;
+}
+
+.recommended-program .button {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+}
+.hero {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}

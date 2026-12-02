@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran | PRIM6 FITNESS</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="respon.js"></script>
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <a href="index.html" class="brand">
+            <img src="logo.jpeg" alt="PRIM6 FITNESS">
+        </a>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="program.html">Program</a></li>
+            <li><a href="kegiatan.html">Kegiatan</a></li>
+            <li><a href="jadwal.html">Jadwal</a></li>
+            <li><a href="health.html">Health</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="daftar.html">Daftar</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="menu-button" id="menuButton" aria-label="Buka menu">☰</button>
+    </nav>
+</header>
+
+<main>
+
+<section class="page-hero">
+    <div class="container">
+        <p class="section-label">REGISTRATION</p>
+        <h1>START YOUR <span>JOURNEY.</span></h1>
+        <p>Isi formulir untuk mengajukan pendaftaran anggota PRIM6 FITNESS.</p>
+    </div>
+</section>
+<section class="content-section">
+    <div class="container form-container">
+        <form class="registration-form" id="registrationForm">
+            <div class="form-row">
+                <div><label for="name">Nama Lengkap</label><input type="text" id="name" required></div>
+                <div><label for="email">Email</label><input type="email" id="email" required></div>
+            </div>
+            <div class="form-row">
+                <div><label for="phone">No. HP</label><input type="tel" id="phone" required></div>
+                <div><label for="gender">Jenis Kelamin</label><select id="gender" required><option value="">Pilih</option><option>Laki-laki</option><option>Perempuan</option></select></div>
+            </div>
+            <div class="form-row">
+                <div><label for="program">Program</label><select id="program" required><option value="">Pilih Program</option><option>Muscle Building</option><option>Weight Loss</option><option>Strength Training</option><option>Cardio Training</option><option>Beginner Program</option><option>Personal Training</option></select></div>
+                <div><label for="membership">Membership</label><select id="membership" required><option value="">Pilih Paket</option><option>Basic</option><option>Premium</option><option>Personal</option></select></div>
+            </div>
+            <div>
+                <label for="program">Program Pilihan</label>
+<input type="text" id="program" name="program" >
+            </div>
+            <label for="message">Catatan / Tujuan Latihan</label>
+            <textarea id="message" rows="5" placeholder="Ceritakan tujuan latihanmu..."></textarea>
+            <button type="submit" class="button button-primary">KIRIM PENDAFTARAN</button>
+            <div id="formMessage" class="result-box"></div>
+        </form>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <img src="logo.jpeg" alt="PRIM6 FITNESS">
+            <p>Pusat kebugaran untuk membangun tubuh yang lebih kuat dan kehidupan yang lebih sehat.</p>
+        </div>
+        <div class="footer-menu">
+            <h3>Navigation</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="program.html">Program</a>
+            <a href="kegiatan.html">Kegiatan</a>
+            <a href="jadwal.html">Jadwal</a>
+        </div>
+        <div class="footer-menu">
+            <h3>Information</h3>
+            <a href="health.html">Health</a>
+            <a href="membership.html">Membership</a>
+            <a href="daftar.html">Pendaftaran</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-contact">
+            <h3>Contact</h3>
+            <p>📍 Jakarta, Indonesia</p>
+            <p>📞 08119277879</p>
+            <p>✉️ info@prim6fitness.com</p>
+            <p>🕐 24 JAM</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 PRIM6 FITNESS. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
